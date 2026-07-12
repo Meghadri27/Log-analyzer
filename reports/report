@@ -1,0 +1,9 @@
+report = f"""
+===== CYBERSHIELD REPORT =====
+
+Successful Logins: {success}
+
+Failed Logins: {failed}
+
+Suspicious IPs:
+"""
